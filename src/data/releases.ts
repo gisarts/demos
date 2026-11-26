@@ -8,10 +8,45 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: 'v1.7.5',
+    date: 'November 2026',
+    title: 'Formulieren exporteren en de kaart in 3D',
+    latest: true,
+    items: [
+      'Een nieuw formulierdashboard met export naar Excel, en een registratiepagina met de registratie op de kaart.',
+      'Vectordata staat in de Digital Twin in 3D: bomen, hagen, lantaarnpalen en bruggen uit de BGT. 3D BAG en de BGT staan er standaard in.',
+      'Per configuratie een legenda op de kaart zelf aanzetten, met alleen de kaarten die op dat moment zichtbaar zijn.',
+      'De buffertool werkt met een afstand in meters vanaf het object, per laag te kiezen, en zit als paneel onderin net als de tekentools.',
+      'Redlining en meten onthouden uw tekeningen, met een kleurpalet, een lijst van tekeningen en een knop om alles te verwijderen. Ze zijn al bruikbaar terwijl de kaartlagen nog laden.',
+      'Per gebruiker inloggen met Azure SSO of met een wachtwoord. Een nieuwe gebruiker met het e-maildomein van de organisatie krijgt standaard SSO.',
+      'Een organisatie kan tweestapsverificatie verplicht stellen.',
+      'Gebruikersbeheer toont accountinformatie en wanneer iemand voor het laatst inlogde, met overzichtelijke en scrollbare configuratielijsten.',
+      'De accountmail is korter en wijst de weg naar de handleiding via de accountknop.',
+      'Wisselen tussen 2D en 3D houdt de getoonde configuratie vast, en de werkbalk blijft compact bij veel tools.',
+      'Bij het printen blijft de gekozen schaal staan, en Street Smart opent op een iPad binnen Cook als de pop-up wordt geblokkeerd.',
+      'Zoeken is sneller zichtbaar bij trage bronnen, en beschermde kaartbronnen vragen niet meer om een inlogvenster van de browser.',
+    ],
+  },
+  {
+    version: 'v1.7.4',
+    date: 'Oktober 2026',
+    title: 'Betrouwbaarder kaartbeheer',
+    items: [
+      'Een kaart wordt in één keer opgeslagen: lagen, groepen, velden en het schaalniveau blijven bij elkaar, ook na het verwijderen van een laag.',
+      'Een import via GetCapabilities overschrijft geen bestaande lagen meer.',
+      'Kaartgroepen en lagen in de kaarteditor alfabetisch sorteren.',
+      'Een registratie toont een verzoeknummer in de kop, en de mails noemen dat nummer met de aanleiding erbij.',
+      'Wie een registratie opent zonder bewerkrecht, ziet dat meteen. De samenvatting van de ingediende gegevens is in te klappen.',
+      'Filters op verschillende velden in het formulieroverzicht werken samen, en de kaartlaag volgt het gekozen tabblad.',
+      'Geometrie van een registratie verslepen en kopiëren, waarna de kaartlaag direct ververst.',
+      'Voorbeelden van achtergrondkaarten laden sneller en betrouwbaarder, ook voor ArcGIS-bronnen.',
+      'EsriJSON-sublagen zijn los aan en uit te zetten.',
+    ],
+  },
+  {
     version: 'v1.7.3',
     date: 'September 2026',
     title: 'Rondleiding en vernieuwde formulieren',
-    latest: true,
     items: [
       'Een interactieve rondleiding vervangt de oude handleiding. Kies een hoofdstuk of loop alles in één keer door; de rondleiding toont alleen de onderdelen die in uw configuratie aan staan.',
       'Staan er veel registraties in beeld, dan bundelt de kaart ze tot genummerde bolletjes in de huisstijl. Zoomt u in tot een overzichtelijk aantal, dan verschijnen de vlakken zelf weer, in hun eigen kleur.',

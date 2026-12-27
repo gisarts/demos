@@ -82,7 +82,7 @@ export const features: Feature[] = [
   {
     title: 'Formulieren & meldingen',
     description:
-      'Dynamische formulieren voor registraties en inspecties op locatie, met foto- en bestandsbijlagen, geometrie, handtekeningen en automatische e-mailmeldingen.',
+      'Dynamische formulieren voor registraties en inspecties op locatie, met foto- en bestandsbijlagen, geometrie, handtekeningen en automatische e-mailmeldingen. Registraties zijn ook in uw eigen database op te slaan.',
     icon: 'clipboard',
   },
   {

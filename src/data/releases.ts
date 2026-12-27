@@ -8,10 +8,26 @@ export interface Release {
 
 export const releases: Release[] = [
   {
+    version: 'v1.7.6',
+    date: 'December 2026',
+    title: 'Formulieren gekoppeld aan uw eigen gegevens',
+    latest: true,
+    items: [
+      'Een formulier kan een tabel in uw eigen database bijhouden. Elke registratie wordt ook daar opgeslagen, en gegevens uit die tabel zijn eenmalig of volgens een vast schema in te lezen.',
+      'Een formulier op een bewerkbare kaartlaag schrijft via de Cook-server in de tabel achter die laag. Wie wat wanneer via Cook wijzigde, blijft per object met historie bewaard.',
+      'Lukt het opslaan in de tabel niet, dan wordt er niets vastgelegd en ziet de gebruiker de foutmelding. Zo lopen Cook en uw database nooit uit elkaar.',
+      'In het formulierbeheer toont het tabblad Verbinding welke tabel en dienst gekoppeld zijn, welke kolommen bij welke velden horen en hoeveel objecten via Cook zijn gewijzigd.',
+      'Objectinformatie van WMS-lagen houdt rekening met de filters en stijlen van de laag, en toont per laag welke objecten zijn aangeklikt, in 2D en in 3D.',
+      'Schuine luchtfoto’s van Cyclomedia openen op een iPad binnen Cook als de pop-up wordt geblokkeerd.',
+      'Printen geeft geen onterechte melding over ingezoomd beeld meer op iPads, Retina-schermen en Windows met schermschaling.',
+      'Een foutmelding bij het importeren staat bovenaan in beeld, en bij een import uit de datacatalogus legt Cook uit welke rechten ontbreken.',
+      'Na het inloggen staat de cursor meteen in het veld voor de code van tweestapsverificatie, ook na een foute code.',
+    ],
+  },
+  {
     version: 'v1.7.5',
     date: 'November 2026',
     title: 'Formulieren exporteren en de kaart in 3D',
-    latest: true,
     items: [
       'Een nieuw formulierdashboard met export naar Excel, en een registratiepagina met de registratie op de kaart.',
       'Vectordata staat in de Digital Twin in 3D: bomen, hagen, lantaarnpalen en bruggen uit de BGT. 3D BAG en de BGT staan er standaard in.',
